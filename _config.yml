@@ -1,0 +1,5 @@
+title: "blog"
+theme: minima
+# A post with a broken header fails the build check.
+strict_front_matter: true
+exclude: [README.md]
